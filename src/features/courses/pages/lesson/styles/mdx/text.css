@@ -1,3 +1,14 @@
+:root,
+[data-theme='light'] {
+  --color-text-translation: #7776b5;
+  --background-translation: rgba(99, 102, 241, 0.08);
+}
+
+[data-theme='dark'] {
+  --color-text-translation: #a5a4e8;
+  --background-translation: rgba(129, 140, 248, 0.12);
+}
+
 /* ----- Highlight ----- */
 
 .mdx-content {
@@ -11,11 +22,28 @@
   }
 
   strong > em {
-    font-weight: 400;
-    line-height: 1.5rem;
-    font-size: 0.875rem;
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 0.5rem;
+    padding: 0.625rem 0.875rem;
+    border-radius: 0.5rem;
+    background: var(--background-translation);
     color: var(--color-text-translation);
-    font-style: normal;
+    font-size: 0.875rem;
+    line-height: 1.5rem;
+    font-style: italic;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+
+  ul strong > em,
+  li strong > em,
+  table strong > em {
+    display: inline-block;
+    width: auto;
+    margin-top: 0;
+    padding: 0.1rem 0.2rem;
   }
 }
 
