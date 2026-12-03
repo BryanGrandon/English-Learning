@@ -22,3 +22,8 @@ The config of the Courses A1 - C2 and order of the lessons
 
 - shared folder
 - config folder in the root src/
+
+### Ruler A1
+
+- Translate in the paragraph and examples use **_text_**
+- Use **_(text)_** if it's on the list
