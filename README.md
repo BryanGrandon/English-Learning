@@ -25,5 +25,5 @@ The config of the Courses A1 - C2 and order of the lessons
 
 ### Ruler A1
 
-- Translate in the paragraph and examples use **_text_**
+- Translate in the paragraph use **_text_**
 - Use **_(text)_** if it's on the list
