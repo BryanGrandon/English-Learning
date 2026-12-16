@@ -66,5 +66,65 @@ export const commonAndProperNounsQuiz: Quiz = {
       explanation:
         'Proper nouns like Paris always begin with a capital letter. Common nouns like friend do not need capitalization.',
     },
+    {
+      id: 'q6',
+      type: 'multiple-choice',
+      question: 'Which of these words is a common noun?',
+      options: [
+        { id: 'a', text: 'Michael' },
+        { id: 'b', text: 'Mountain' },
+        { id: 'c', text: 'Brazil' },
+      ],
+      correctAnswer: 'b',
+      explanation: 'Mountain is a common noun because it names a general type of place, not a specific mountain.',
+    },
+    {
+      id: 'q7',
+      type: 'multiple-choice',
+      question: "Identify the common nouns in this sentence: 'John has a new bicycle.'",
+      options: [
+        { id: 'a', text: 'John and new' },
+        { id: 'b', text: 'Has and bicycle' },
+        { id: 'c', text: 'Bicycle' },
+      ],
+      correctAnswer: 'c',
+      explanation: 'Bicycle is a common noun because it names a general type of thing. John is a proper noun.',
+    },
+    {
+      id: 'q8',
+      type: 'multiple-choice',
+      question: 'Which group contains only proper nouns?',
+      options: [
+        { id: 'a', text: 'Monday, Sarah, Canada' },
+        { id: 'b', text: 'Teacher, Monday, city' },
+        { id: 'c', text: 'School, London, doctor' },
+      ],
+      correctAnswer: 'a',
+      explanation: 'Monday, Sarah, and Canada are proper nouns because they name a specific day, person, and country.',
+    },
+    {
+      id: 'q9',
+      type: 'multiple-choice',
+      question: 'Which sentence contains a proper noun?',
+      options: [
+        { id: 'a', text: 'My sister has a cat.' },
+        { id: 'b', text: 'We visited Madrid last summer.' },
+        { id: 'c', text: 'The teacher is very kind.' },
+      ],
+      correctAnswer: 'b',
+      explanation: 'Madrid is a proper noun because it is the specific name of a city.',
+    },
+    {
+      id: 'q10',
+      type: 'multiple-choice',
+      question: 'Which sentence is written correctly?',
+      options: [
+        { id: 'a', text: 'I study English with my friend Anna.' },
+        { id: 'b', text: 'I study english with my friend anna.' },
+        { id: 'c', text: 'I study English with my Friend Anna.' },
+      ],
+      correctAnswer: 'a',
+      explanation: 'English and Anna are proper nouns, so they begin with capital letters. Friend is a common noun.',
+    },
   ],
 }

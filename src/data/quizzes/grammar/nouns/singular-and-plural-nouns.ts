@@ -66,5 +66,65 @@ export const singularAndPluralNounsQuiz: Quiz = {
       explanation:
         'Three indicates more than one dog, so the plural form dogs is needed. Are agrees with the plural subject.',
     },
+    {
+      id: 'q6',
+      type: 'multiple-choice',
+      question: 'What is the plural form of "baby"?',
+      options: [
+        { id: 'a', text: 'Babys' },
+        { id: 'b', text: 'Babyes' },
+        { id: 'c', text: 'Babies' },
+      ],
+      correctAnswer: 'c',
+      explanation: 'When a noun ends in a consonant + y, we change y to -ies. Baby becomes babies.',
+    },
+    {
+      id: 'q7',
+      type: 'multiple-choice',
+      question: 'Which word is singular?',
+      options: [
+        { id: 'a', text: 'Children' },
+        { id: 'b', text: 'Women' },
+        { id: 'c', text: 'Person' },
+      ],
+      correctAnswer: 'c',
+      explanation: 'Person is singular. Its irregular plural form is people.',
+    },
+    {
+      id: 'q8',
+      type: 'multiple-choice',
+      question: 'What is the plural form of "watch"?',
+      options: [
+        { id: 'a', text: 'Watchs' },
+        { id: 'b', text: 'Watches' },
+        { id: 'c', text: 'Watchies' },
+      ],
+      correctAnswer: 'b',
+      explanation: 'Nouns ending in -ch usually form their plural by adding -es. Watch becomes watches.',
+    },
+    {
+      id: 'q9',
+      type: 'multiple-choice',
+      question: 'Choose the correct sentence.',
+      options: [
+        { id: 'a', text: 'The children are playing.' },
+        { id: 'b', text: 'The childs are playing.' },
+        { id: 'c', text: 'The children is playing.' },
+      ],
+      correctAnswer: 'a',
+      explanation: 'Children is the irregular plural of child, and we use are with plural subjects.',
+    },
+    {
+      id: 'q10',
+      type: 'multiple-choice',
+      question: 'What is the plural form of "city"?',
+      options: [
+        { id: 'a', text: 'Citys' },
+        { id: 'b', text: 'Cities' },
+        { id: 'c', text: 'Cityes' },
+      ],
+      correctAnswer: 'b',
+      explanation: 'When a noun ends in a consonant + y, we change y to -ies. City becomes cities.',
+    },
   ],
 }
