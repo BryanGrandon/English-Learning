@@ -11,47 +11,60 @@ import HeroIllustration from './components/EnglishIllustration'
 import HeaderSection from '@shared/components/layout/HeaderSection.astro'
 import SectionLayout from '@shared/components/layout/SectionLayout.astro'
 import HomeCourses from './components/HomeCourses'
+import { NAV_ROUTES } from '@config/routes'
 ---
 
 <main class={cn('bg-background flex flex-col')}>
   <HeroLayout {...HERO_HOME}>
     <div slot='buttons' class='flex flex-col md:flex-row items-center gap-2'>
       <Button text='Start Learning' rightIcon={ArrowRight} ariaLabel='Start learning' primary />
-      <Button text='Explore Courses' ariaLabel='Explore courses' leftIcon={BookOpen} />
+      <Button
+        text='Explore Courses'
+        ariaLabel='Explore courses'
+        leftIcon={BookOpen}
+        onClick={() => (window.location.href = NAV_ROUTES.COURSES)}
+      />
     </div>
     <HeroIllustration slot='illustration' />
   </HeroLayout>
 
   <SectionLayout label='Learning'>
-    <HeaderSection title='Your Learning Path' paragraph='A structured path to help you reach your goals.' />
+    <section class='flex justify-between items-start'>
+      <HeaderSection title='Your Learning Path' paragraph='A structured path to help you reach your goals.' />
+      <a
+        href={NAV_ROUTES.COURSES}
+        class='inline-flex items-center gap-2 font-medium underline-offset-4 transition-colors hover:underline text-brand hover:text-accent group'
+      >
+        More Courses
+        <ArrowRight size={16} className='transition-transform duration-300 group-hover:translate-x-1' />
+      </a>
+    </section>
     <HomeCourses client:load />
   </SectionLayout>
 
   <SectionLayout label='Topics' background='bg-surface'>
     <HeaderSection title='Learn by topics' paragraph='Focus on what you want to learn.' />
     <article class='grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-4'>
-      {
-        HOME_TOPICS.map(({ icon: Icon, title, description, url, key }) => (
-          <a
-            href={url}
-            aria-label={`Explore ${title}`}
-            class='group flex flex-col justify-between gap-4 rounded-xl border border-divider bg-surface-elevated p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand hover:shadow-lg'
-          >
-            <div class='flex items-center gap-4'>
-              <div class='flex size-14 items-center justify-center rounded-xl bg-brand/10 text-brand transition-colors duration-300 group-hover:bg-brand group-hover:text-white'>
-                <Icon size={30} />
-              </div>
+      {HOME_TOPICS.map(({ icon: Icon, title, description, url, key }) => (
+        <a
+          href={url}
+          aria-label={`Explore ${title}`}
+          class='group flex flex-col justify-between gap-4 rounded-xl border border-divider bg-surface-elevated p-6 shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-brand hover:shadow-lg'
+        >
+          <div class='flex items-center gap-4'>
+            <div class='flex size-14 items-center justify-center rounded-xl bg-brand/10 text-brand transition-colors duration-300 group-hover:bg-brand group-hover:text-white'>
+              <Icon size={30} />
             </div>
+          </div>
 
-            <div class='space-y-2'>
-              <h3 class='text-xl font-bold transition-colors group-hover:text-brand'>{title}</h3>
-              <p class='text-sm leading-relaxed text-muted-foreground'>{description}</p>
-            </div>
+          <div class='space-y-2'>
+            <h3 class='text-xl font-bold transition-colors group-hover:text-brand'>{title}</h3>
+            <p class='text-sm leading-relaxed text-muted-foreground'>{description}</p>
+          </div>
 
-            <span class='w-fit font-semibold text-brand'>Explore</span>
-          </a>
-        ))
-      }
+          <span class='w-fit font-semibold text-brand'>Explore</span>
+        </a>
+      ))}
     </article>
   </SectionLayout>
 
@@ -61,17 +74,15 @@ import HomeCourses from './components/HomeCourses'
       paragraph='Explore the tools designed to make learning English easier and more engaging.'
     />
     <article class='grid grid-cols-[repeat(auto-fit,minmax(350px,1fr))] gap-8'>
-      {
-        PLATFORM_FEATURES.map(({ title, description, icon: Icon }) => (
-          <section class='flex flex-col gap-4'>
-            <Icon size={38} className='text-accent' />
-            <div class='grid gap-2'>
-              <h3 class='font-semibold'>{title}</h3>
-              <p>{description}</p>
-            </div>
-          </section>
-        ))
-      }
+      {PLATFORM_FEATURES.map(({ title, description, icon: Icon }) => (
+        <section class='flex flex-col gap-4'>
+          <Icon size={38} className='text-accent' />
+          <div class='grid gap-2'>
+            <h3 class='font-semibold'>{title}</h3>
+            <p>{description}</p>
+          </div>
+        </section>
+      ))}
     </article>
   </SectionLayout>
 </main>
