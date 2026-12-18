@@ -14,9 +14,9 @@ const topics: Topic[] = await getTopicsWithLessons(level)
 ---
 
 <main class='pt-18 px-4 md:px-8'>
-  <article class='max-width grid grid-cols-1 md:grid-cols-[1fr_3fr] gap-8'>
+  <article class='max-width grid grid-cols-1 md:grid-cols-[1fr_3fr] gap-8 relative'>
     <AsideCourses level={level} topics={topics} />
-    <article class=''>
+    <article>
       <slot name='content' />
     </article>
   </article>

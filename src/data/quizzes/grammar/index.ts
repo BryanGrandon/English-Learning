@@ -15,4 +15,7 @@ export const QUIZZES_LESSONS = {
   'definite-article': definiteArticleQuiz,
 
   // ----- Pronouns ----- // A1
+  // Add quizzes
+  // Create componentes
+  // Create Hook engine
 }

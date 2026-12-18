@@ -4,6 +4,7 @@ import Layout from '@layouts/Layout.astro'
 import { render } from 'astro:content'
 import LessonPage from '@features/courses/pages/lesson/LessonPage.astro'
 import type { EnglishLevel } from '@shared/constants/english-level'
+import LessonQuiz from '@features/quiz/components/LessonQuiz'
 
 export async function getStaticPaths() {
   const lessons = await getCollection('grammar')
@@ -27,14 +28,16 @@ const level = lesson.data.level as EnglishLevel
 
 <Layout>
   <LessonPage level={level}>
-    <article slot='content' class='grid gap-4 p-4'>
+    <article slot='content' class='grid gap-4 p-4 relative'>
       <section class='border-b border-divider pb-5'>
         <h1 class='font-bold tracking-tight'>{lesson.data.title}</h1>
         <p class='text-base text-accent sm:text-lg'>{lesson.data.translation}</p>
       </section>
       <section class='mdx-content'>
-        <Content slot='content' />
+        <Content />
+        <hr />
       </section>
+      <LessonQuiz lessonId={lesson.id} client:load />
     </article>
   </LessonPage>
 </Layout>
